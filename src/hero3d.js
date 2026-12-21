@@ -57,7 +57,7 @@ let scrollP=0;window.addEventListener('scroll',()=>{scrollP=Math.min(window.scro
 let visible=true;new IntersectionObserver(([e])=>{visible=e.isIntersecting}).observe(canvas);
 const t0=performance.now();
 function frame(){
-const t=(performance.now()-t0)/1000;
+const t=(performance.now()-t0)/1000*(REDUCE?.4:1);if(REDUCE){mouse.tx=mouse.ty=0;scrollP=0}
 mouse.x+=(mouse.tx-mouse.x)*.05;mouse.y+=(mouse.ty-mouse.y)*.05;
 coreMat.uniforms.uTime.value=t;pm.uniforms.uTime.value=t;
 core.rotation.y=t*.15+mouse.x*.6;core.rotation.x=mouse.y*.5;
@@ -70,7 +70,7 @@ root.rotation.z=scrollP*.6;
 renderer.render(scene,camera);
 }
 function loop(){requestAnimationFrame(loop);if(visible&&!document.hidden)frame()}
-if(REDUCE){frame()}else{loop()}
+loop()
 if(!window.__introDone){window.__introDone=1;window.__intro&&window.__intro()}
 }
 

@@ -253,7 +253,8 @@ footer a:hover{color:#fff}
 /* reveal fallback (no JS / reduced motion) */
 .rv{opacity:1}
 .js .rv{opacity:0;transform:translateY(40px)}
-.reduce .rv{opacity:1!important;transform:none!important}
+.reduce .rv{transform:none!important}
+.reduce .hz-wrap{overflow-x:auto;scroll-snap-type:x mandatory}.reduce .sol{scroll-snap-align:start}
 
 @media (max-width:1024px){
 .svc{grid-template-columns:1fr 1fr}.card,.card.wide{grid-column:span 1}
@@ -487,7 +488,8 @@ window.open('https://wa.me/60142511993?text='+encodeURIComponent(t),'_blank');
 });
 function hideLoader(){}
 
-if(REDUCE||!window.gsap){hideLoader();document.querySelectorAll('.rv').forEach(function(el){el.style.opacity=1;el.style.transform='none'});return}
+if(!window.gsap){document.querySelectorAll('.rv').forEach(function(el){el.style.opacity=1;el.style.transform='none'});return}
+if(REDUCE){gsap.registerPlugin(ScrollTrigger);gsap.from('.hero-in',{opacity:0,duration:1.2});gsap.utils.toArray('.rv').forEach(function(el){gsap.fromTo(el,{opacity:0},{opacity:1,duration:1,scrollTrigger:{trigger:el,start:'top 90%'}})});return}
 gsap.registerPlugin(ScrollTrigger);
 
 /* smooth scroll */
