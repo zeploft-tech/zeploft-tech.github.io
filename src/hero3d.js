@@ -74,13 +74,25 @@ loop()
 if(!window.__introDone){window.__introDone=1;window.__intro&&window.__intro()}
 }
 
-/* CTA band: animated gradient mesh in 2D canvas (cheap) */
+/* CTA band: 3D particle wave field */
 const bc=document.getElementById('band');
-if(bc){const ctx=bc.getContext('2d');let w,h;function bs(){w=bc.width=bc.clientWidth*.5;h=bc.height=bc.clientHeight*.5}bs();window.addEventListener('resize',bs);
-const blobs=[['#3d6bff',.2,.3],['#19c6b7',.8,.6],['#ff5a5f',.55,.15],['#8b5cf6',.3,.85]];
+if(bc){let br;try{br=new WebGLRenderer({canvas:bc,antialias:true,alpha:true})}catch(e){}
+if(br){
+br.setPixelRatio(Math.min(window.devicePixelRatio,1.5));
+const bs=new Scene(),bcam=new PerspectiveCamera(50,1,.1,100);bcam.position.set(0,5.5,11);bcam.lookAt(0,0,0);
+const GX=window.innerWidth<820?60:120,GZ=40,arr=new Float32Array(GX*GZ*3);
+for(let x=0;x<GX;x++)for(let z=0;z<GZ;z++){const k=(x*GZ+z)*3;arr[k]=(x/(GX-1)-.5)*28;arr[k+1]=0;arr[k+2]=(z/(GZ-1)-.5)*14}
+const bg=new BufferGeometry();bg.setAttribute('position',new BufferAttribute(arr,3));
+const bmat=new ShaderMaterial({uniforms:{uTime:{value:0},uM:{value:new Color(0,0,0)},uPR:{value:br.getPixelRatio()}},transparent:true,depthWrite:false,blending:AdditiveBlending,
+vertexShader:`uniform float uTime;uniform vec3 uM;uniform float uPR;varying float vH;varying float vX;void main(){vec3 p=position;float d=distance(p.xz,uM.xz);float h=sin(p.x*.45+uTime)*.55+cos(p.z*.6+uTime*.8)*.45+sin(d*1.4-uTime*3.)*.9*exp(-d*.25)*uM.y;p.y=h;vH=h;vX=position.x/28.+.5;vec4 mv=modelViewMatrix*vec4(p,1.);gl_PointSize=(2.2+h*1.2)*uPR*(10./-mv.z);gl_Position=projectionMatrix*mv;}`,
+fragmentShader:`varying float vH;varying float vX;void main(){float d=length(gl_PointCoord-.5);if(d>.5)discard;vec3 a=vec3(.24,.42,1.),b=vec3(.1,.78,.72),c=vec3(1.,.35,.37);vec3 col=mix(mix(a,b,vX),c,smoothstep(.6,1.4,vH));gl_FragColor=vec4(col,(1.-d*2.)*(.55+vH*.3));}`});
+const field=new Points(bg,bmat);bs.add(field);
+const bsz=()=>{const w=bc.clientWidth,h=bc.clientHeight;br.setSize(w,h,false);bcam.aspect=w/h;bcam.updateProjectionMatrix()};bsz();window.addEventListener('resize',bsz);
+const tm={x:0,z:0,s:0},cm={x:0,z:0,s:0};
+bc.parentElement.addEventListener('pointermove',e=>{const r=bc.getBoundingClientRect();tm.x=((e.clientX-r.left)/r.width-.5)*24;tm.z=((e.clientY-r.top)/r.height-.5)*12;tm.s=1});
+bc.parentElement.addEventListener('pointerleave',()=>{tm.s=0});
 let bv=false;new IntersectionObserver(([e])=>{bv=e.isIntersecting}).observe(bc);
-function bd(t){ctx.fillStyle='#0a0f1f';ctx.fillRect(0,0,w,h);ctx.globalCompositeOperation='lighter';
-blobs.forEach(([c,x,y],i)=>{const px=(x+Math.sin(t/2200+i*1.7)*.18)*w,py=(y+Math.cos(t/2600+i)*.2)*h,r=Math.max(w,h)*.45;const g=ctx.createRadialGradient(px,py,0,px,py,r);g.addColorStop(0,c+'aa');g.addColorStop(1,c+'00');ctx.fillStyle=g;ctx.fillRect(0,0,w,h)});
-ctx.globalCompositeOperation='source-over'}
-function bl(t){requestAnimationFrame(bl);if(bv)bd(t)}
-if(REDUCE)bd(0);else requestAnimationFrame(bl);}
+const b0=performance.now();
+function bf(){const t=(performance.now()-b0)/1000*(REDUCE?.35:1);cm.x+=(tm.x-cm.x)*.08;cm.z+=(tm.z-cm.z)*.08;cm.s+=(tm.s-cm.s)*.05;bmat.uniforms.uTime.value=t;bmat.uniforms.uM.value.set(cm.x,cm.s,cm.z);field.rotation.y=Math.sin(t*.1)*.08;br.render(bs,bcam)}
+(function bl(){requestAnimationFrame(bl);if(bv&&!document.hidden)bf()})();
+}}
