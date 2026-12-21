@@ -47,7 +47,7 @@ const pts=new Points(pg,pm);scene.add(pts);
 
 /* band canvas: simple flowing gradient via second renderer-free 2D */
 function size(){const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();
-const desk=w>1024,tab=w>620;root.position.x=desk?3.1:(tab?2.2:1.6);root.position.y=desk?0:(tab?1.6:2.6);root.scale.setScalar(desk?1:(tab?.7:.55));}
+const desk=w>1024,tab=w>620;root.position.x=desk?3.1:(tab?2.2:2.1);root.position.y=desk?0:(tab?1.6:3.4);root.scale.setScalar(desk?1:(tab?.7:.5));}
 size();window.addEventListener('resize',size);
 
 const mouse={x:0,y:0,tx:0,ty:0};
