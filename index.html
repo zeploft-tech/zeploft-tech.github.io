@@ -54,7 +54,8 @@ header.scrolled{background:rgba(255,255,255,.88);backdrop-filter:blur(14px);-web
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:21px}
 .brand img{width:40px;height:40px;border-radius:10px}
 .brand b{color:var(--blue);font-weight:700}
-.menu{display:flex;gap:32px;font-weight:500;font-size:15px;color:var(--muted)}
+.menu{display:flex;gap:30px;font-weight:500;font-size:15px;color:var(--muted);white-space:nowrap}
+.btn{white-space:nowrap}
 .menu a:hover{color:var(--ink)}
 .nav .btn{padding:11px 20px;font-size:14px}
 .menu-btn{display:none;background:none;border:0;cursor:pointer;color:var(--ink)}
@@ -233,11 +234,13 @@ footer a:hover{color:#fff}
 .steps::before{display:none}
 .cta-band{flex-direction:column;align-items:flex-start;padding:48px}
 .fgrid{grid-template-columns:1fr 1fr}
-}
-@media (max-width:760px){
-.menu,.nav .btn{display:none}
+.menu{display:none}
 .menu-btn{display:block}
 .menu.open{display:flex;position:absolute;top:76px;left:0;right:0;flex-direction:column;background:#fff;padding:22px 24px;gap:18px;border-bottom:1px solid var(--line);box-shadow:0 20px 30px -20px rgba(11,20,48,.2)}
+.nav .btn{margin-left:auto}
+}
+@media (max-width:760px){
+.nav .btn{display:none}
 .hero{padding:130px 0 70px}
 .bento,.ind,.steps,.tiles,.row,.fgrid{grid-template-columns:1fr}
 .card.wide{grid-column:auto}
