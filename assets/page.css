@@ -112,3 +112,20 @@ body{padding-bottom:76px}.sec{padding:60px 0}}
 .tw{overflow-x:auto;margin:16px 0}
 .prose table{width:100%;border-collapse:collapse}
 .prose th,.prose td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line)}
+
+/* video */
+.vid{position:relative;border-radius:22px;overflow:hidden;background:#0a0f1f;aspect-ratio:16/9;box-shadow:0 30px 60px -34px rgba(11,20,48,.55)}
+.vid.tall{aspect-ratio:9/16}
+.vid video{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover}
+.vid.on video{object-fit:contain}
+.vplay{position:absolute;inset:0;width:100%;height:100%;border:0;background:linear-gradient(to top,rgba(10,15,31,.5),transparent 38%);cursor:pointer;display:flex;align-items:flex-end;padding:18px;text-align:left;font:inherit}
+.vid.on .vplay{display:none}
+.vplay:focus-visible{outline-offset:-6px;border-radius:22px}
+.vplay>span{display:flex;align-items:center;gap:14px;background:#fff;color:var(--ink);border-radius:999px;padding:8px 22px 8px 8px;font-weight:600;line-height:1.25;box-shadow:0 12px 30px -12px rgba(11,20,48,.6)}
+.vplay i{flex:none;width:46px;height:46px;border-radius:50%;background:var(--blue);display:grid;place-items:center;transition:transform .3s var(--ease)}
+.vplay:hover i{transform:scale(1.1)}
+.vplay svg{width:20px;height:20px;fill:#fff;margin-left:3px}
+.vplay small{display:block;font-weight:500;font-size:.85rem;color:var(--muted)}
+@media (max-width:560px){.vplay{padding:12px}.vplay>span{gap:10px;padding:5px 16px 5px 5px;font-size:.92rem}.vplay i{width:36px;height:36px}.vplay svg{width:16px;height:16px}.vplay small{display:none}}
+.vtxt h2,.vwrap h2{text-wrap:balance}
+.vwrap{max-width:1000px;margin:0 auto}
