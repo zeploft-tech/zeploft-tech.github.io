@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url><loc>https://zeploft.com/</loc><lastmod>2026-12-23</lastmod><priority>1.0</priority></url>
 <url><loc>https://zeploft.com/services/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
-<url><loc>https://zeploft.com/services/ai-chatbot-whatsapp-automation/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
-<url><loc>https://zeploft.com/services/ai-workflow-automation/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
-<url><loc>https://zeploft.com/services/website-ecommerce-development/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
-<url><loc>https://zeploft.com/services/ai-content-graphic-design-video/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
-<url><loc>https://zeploft.com/services/data-analytics-power-bi/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+<url><loc>https://zeploft.com/services/ai-chatbot-whatsapp-automation/</loc><image:image><image:loc>https://zeploft.com/media/services/whatsapp-ai-chatbot-1100.webp</image:loc></image:image><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+<url><loc>https://zeploft.com/services/ai-workflow-automation/</loc><image:image><image:loc>https://zeploft.com/media/services/workflow-automation-1100.webp</image:loc></image:image><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+<url><loc>https://zeploft.com/services/website-ecommerce-development/</loc><image:image><image:loc>https://zeploft.com/media/services/website-development-1100.webp</image:loc></image:image><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+<url><loc>https://zeploft.com/services/ai-content-graphic-design-video/</loc><image:image><image:loc>https://zeploft.com/media/services/content-video-production-1100.webp</image:loc></image:image><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+<url><loc>https://zeploft.com/services/data-analytics-power-bi/</loc><image:image><image:loc>https://zeploft.com/media/services/data-analytics-dashboard-1100.webp</image:loc></image:image><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
 <url><loc>https://zeploft.com/services/ai-agent-development/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
 <url><loc>https://zeploft.com/services/crm-business-management-systems/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
 <url><loc>https://zeploft.com/services/it-support-cloud-solutions/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
