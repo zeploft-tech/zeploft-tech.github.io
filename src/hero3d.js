@@ -21,7 +21,7 @@ void main(){float d=snoise(normal*1.4+uTime*.35)*.28;vD=d;vec3 p=position+normal
 fragmentShader:`uniform vec3 uA;uniform vec3 uB;uniform vec3 uC;uniform float uTime;varying vec3 vN;varying vec3 vP;varying float vD;
 void main(){vec3 v=normalize(-vP);float f=pow(1.-max(dot(vN,v),0.),2.2);vec3 col=mix(uA,uB,smoothstep(-.25,.25,vD+sin(uTime*.5)*.1));col=mix(col,uC,smoothstep(.18,.3,vD)*.6);col+=f*vec3(.6,.9,1.)*.9;gl_FragColor=vec4(col*(.35+f*1.2),.92);}`,
 transparent:true});
-const core=new Mesh(new IcosahedronGeometry(1.55,mobile?32:64),coreMat);
+const core=new Mesh(new IcosahedronGeometry(1.55,mobile?20:40),coreMat);
 root.add(core);
 const wire=new Mesh(new IcosahedronGeometry(2.25,2),new MeshBasicMaterial({color:0x5b84ff,wireframe:true,transparent:true,opacity:.14}));
 root.add(wire);
@@ -69,14 +69,16 @@ camera.position.z=9+scrollP*4;camera.position.y=-scrollP*1.5;camera.lookAt(root.
 root.rotation.z=scrollP*.6;
 renderer.render(scene,camera);
 }
-function loop(){requestAnimationFrame(loop);if(visible&&!document.hidden)frame()}
+/* phones draw at about 30 frames a second: same look, half the work */
+let last=0;
+function loop(now=0){requestAnimationFrame(loop);if(!visible||document.hidden||(mobile&&now-last<30))return;last=now;frame()}
 loop()
 if(!window.__introDone){window.__introDone=1;window.__intro&&window.__intro()}
 }
 
 /* CTA band: 3D particle wave field */
 const bc=document.getElementById('band');
-if(bc){let br;try{br=new WebGLRenderer({canvas:bc,antialias:true,alpha:true})}catch(e){}
+const startBand=()=>{let br;try{br=new WebGLRenderer({canvas:bc,antialias:true,alpha:true})}catch(e){}
 if(br){
 br.setPixelRatio(Math.min(window.devicePixelRatio,1.5));
 const bs=new Scene(),bcam=new PerspectiveCamera(50,1,.1,100);bcam.position.set(0,5.5,11);bcam.lookAt(0,0,0);
@@ -95,4 +97,6 @@ let bv=false;new IntersectionObserver(([e])=>{bv=e.isIntersecting}).observe(bc);
 const b0=performance.now();
 function bf(){const t=(performance.now()-b0)/1000*(REDUCE?.35:1);cm.x+=(tm.x-cm.x)*.08;cm.z+=(tm.z-cm.z)*.08;cm.s+=(tm.s-cm.s)*.05;bmat.uniforms.uTime.value=t;bmat.uniforms.uM.value.set(cm.x,cm.s,cm.z);field.rotation.y=Math.sin(t*.1)*.08;br.render(bs,bcam)}
 (function bl(){requestAnimationFrame(bl);if(bv&&!document.hidden)bf()})();
-}}
+}};
+/* the band sits far down the page, so it starts only when the visitor gets near it */
+if(bc){const near=new IntersectionObserver(([e])=>{if(e.isIntersecting){near.disconnect();startBand()}},{rootMargin:'600px'});near.observe(bc)}
