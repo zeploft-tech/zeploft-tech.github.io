@@ -485,6 +485,9 @@ body{padding-bottom:76px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 /* phones: no live blur over the moving 3D scene, it looks the same and scrolls smoother */
 @media (max-width:820px){.pill,.btn-g,.mbar,.float-card{backdrop-filter:none;-webkit-backdrop-filter:none}.mbar{background:rgba(10,15,31,.97)}}
+/* ai demo */
+.dm{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}.dm h2{font-size:clamp(2.1rem,3.6vw,3rem);margin:14px 0;text-wrap:balance}.dm p{color:var(--muted);font-size:1.1rem;margin-bottom:28px}.dm-i{display:block;border-radius:18px;overflow:hidden;border:1px solid rgba(11,20,48,.12);box-shadow:0 24px 60px rgba(11,20,48,.14)}.dm-i img{display:block;width:100%;height:auto}
+@media (max-width:820px){.dm{grid-template-columns:1fr;gap:28px}}
 /* lang switch */.lang{display:inline-flex;flex:none;padding:3px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);font-size:.82rem;font-weight:600;line-height:1}.lang a{display:grid;place-items:center;min-width:40px;min-height:34px;padding:0 8px;border-radius:999px;color:#c9d2ee}.lang a:hover{color:#fff}.lang a[aria-current]{background:#fff;color:#0b1430}.nav-r{display:flex;align-items:center;gap:12px;flex:none}
 @media (min-width:821px) and (max-width:920px){.nav .btn-p.hide-m{display:none}}@media (max-width:820px){.nav-r{gap:6px}}@media (max-width:400px){.nav .logo{font-size:1.12rem;gap:8px}.nav .logo img{width:36px;height:36px}}@media (min-width:821px) and (max-width:1180px){.menu a{padding:8px 8px;font-size:.86rem}.menu{gap:0}.nav{gap:10px}.nav-r{gap:8px}.nav .btn{padding:12px 14px;font-size:.86rem}}/* end lang switch */
 </style>
@@ -500,6 +503,7 @@ body{padding-bottom:76px}
 <ul class="menu" id="menu">
 <li><a href="#services">Servis</a></li>
 <li><a href="#prices">Harga</a></li>
+<li><a href="/ai-demo/">Demo AI</a></li>
 <li><a href="#process">Proses</a></li>
 <li><a href="#why">Kelebihan</a></li>
 <li><a href="#faq">Soalan</a></li>
@@ -555,6 +559,13 @@ body{padding-bottom:76px}
 <div class="pr rv"><div class="pr-c"><h3>Landing page</h3><p class="pr-f">Bermula dari</p><p class="pr-n">RM199</p><p>1 halaman untuk satu tawaran, acara atau kempen iklan.</p><a class="btn btn-p" href="#contact" data-svc="Pembangunan Website &amp; E-Commerce" data-msg="Hai, saya berminat dengan landing page (dari RM199).">Minta sebut harga</a></div><div class="pr-c"><h3>Website syarikat</h3><p class="pr-f">Bermula dari</p><p class="pr-n">RM399</p><p>Sehingga 5 halaman, seperti utama, profil, servis dan hubungi.</p><a class="btn btn-p" href="#contact" data-svc="Pembangunan Website &amp; E-Commerce" data-msg="Hai, saya berminat dengan website syarikat (dari RM399).">Minta sebut harga</a></div><div class="pr-c"><h3>Kedai online</h3><p class="pr-f">Bermula dari</p><p class="pr-n">RM999</p><p>Sehingga 20 produk, dengan halaman produk dan troli.</p><a class="btn btn-p" href="#contact" data-svc="Pembangunan Website &amp; E-Commerce" data-msg="Hai, saya berminat dengan kedai online (dari RM999).">Minta sebut harga</a></div></div>
 <ul class="pr-t"><li>Templat sedia ada dengan logo dan warna anda</li><li>Termasuk satu pusingan perubahan</li><li>Teks dan gambar disediakan oleh anda</li><li>Domain dan hosting tahunan dicaj berasingan</li></ul>
 <a class="sv-d" href="/ms/buat-website-malaysia/#prices">Lihat butiran harga penuh</a>
+</div>
+</section>
+
+<section class="sec" id="ai-demo">
+<div class="wrap dm">
+<div class="rv"><span class="eyebrow">Demo Langsung</span><h2>Cuba sendiri sistem AI kami</h2><p>Zeploft AI menjawab soalan daripada dokumen syarikat, menyediakan permohonan, membuat carta dan mengurus kelulusan. Buka dengan data contoh, tanpa perlu mendaftar.</p><div class="cta"><a href="/ai-demo/" class="btn btn-p">Buka demo langsung</a></div></div>
+<a class="dm-i rv" href="/ai-demo/" aria-label="Buka demo langsung Zeploft AI"><img src="/media/zeploft-ai-demo.webp" width="1200" height="760" loading="lazy" decoding="async" alt="Papan pemuka Zeploft AI dengan angka jualan dan carta contoh"></a>
 </div>
 </section>
 
@@ -675,7 +686,7 @@ body{padding-bottom:76px}
 <div class="fgrid">
 <div><a href="/ms/" class="logo" style="margin-bottom:16px"><img src="/logo-126.webp" alt="" width="42" height="42">Zeploft <span>Tech</span></a><p>Rakan IT lengkap anda untuk website, perisian, automasi AI dan sistem perniagaan. Berpangkalan di Malaysia, berkhidmat untuk pelanggan di seluruh dunia.</p></div>
 <div><h3>Servis</h3><ul><li><a href="/ms/buat-website-malaysia/">Website &amp; E-Commerce</a></li><li><a href="/ms/chatbot-whatsapp-malaysia/">Chatbot AI &amp; WhatsApp</a></li><li><a href="/ms/services/ai-workflow-automation/">Automasi Aliran Kerja</a></li><li><a href="/ms/services/ai-content-graphic-design-video/">Kandungan &amp; Video</a></li><li><a href="/ms/services/data-analytics-power-bi/">Analitik Data &amp; BI</a></li><li><a href="/ms/services/">Semua servis</a></li></ul></div>
-<div><h3>Syarikat</h3><ul><li><a href="#prices">Harga</a></li><li><a href="#solutions">Penyelesaian</a></li><li><a href="#process">Proses</a></li><li><a href="#why">Kelebihan</a></li><li><a href="/ms/guides/">Panduan</a></li><li><a href="#faq">Soalan</a></li><li><a href="#contact">Hubungi</a></li><li><a href="/ms/privacy/">Privasi</a></li></ul></div>
+<div><h3>Syarikat</h3><ul><li><a href="#prices">Harga</a></li><li><a href="#solutions">Penyelesaian</a></li><li><a href="#process">Proses</a></li><li><a href="#why">Kelebihan</a></li><li><a href="/ms/guides/">Panduan</a></li><li><a href="/ai-demo/">Demo AI</a></li><li><a href="#faq">Soalan</a></li><li><a href="#contact">Hubungi</a></li><li><a href="/ms/privacy/">Privasi</a></li></ul></div>
 <div><h3>Hubungi kami</h3><ul><li><a href="mailto:zeplofttech@gmail.com">zeplofttech@gmail.com</a></li><li><a href="https://wa.me/60142511993?text=Hi%20Zeploft%20Tech%21%20Saya%20jumpa%20website%20anda%20dan%20ingin%20bertanya%20tentang%20satu%20servis.">+60 14-251 1993</a></li><li>Petaling Jaya, Malaysia</li></ul></div>
 </div>
 <div class="fbig" aria-hidden="true"><span>Z</span><span>E</span><span>P</span><span>L</span><span>O</span><span>F</span><span>T</span></div>
@@ -763,7 +774,7 @@ gsap.from('.step',{y:50,opacity:0,stagger:.15,duration:1,ease:'expo.out',scrollT
 
 /* ===== v2 motion ===== */
 gsap.to('#prog',{scaleX:1,ease:'none',scrollTrigger:{start:0,end:'max',scrub:.3}});
-document.querySelectorAll('.menu a').forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s)ScrollTrigger.create({trigger:s,start:'top 50%',end:'bottom 50%',onToggle:function(st){a.classList.toggle('act',st.isActive)}})});
+document.querySelectorAll('.menu a[href^="#"]').forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s)ScrollTrigger.create({trigger:s,start:'top 50%',end:'bottom 50%',onToggle:function(st){a.classList.toggle('act',st.isActive)}})});
 /* split headings into words */
 document.querySelectorAll('.sec h2, .band h2').forEach(function(h){
 var walk=function(node){Array.from(node.childNodes).forEach(function(n){if(n.nodeType===3){var f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(function(t){if(!t)return;if(/^\s+$/.test(t)){f.appendChild(document.createTextNode(t));return}var w=document.createElement('span');w.className='w';var i=document.createElement('span');i.textContent=t;w.appendChild(i);f.appendChild(w)});n.replaceWith(f)}else if(n.nodeType===1&&!n.classList.contains('w')){walk(n)}})};

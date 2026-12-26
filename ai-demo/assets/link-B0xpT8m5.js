@@ -1,0 +1,1 @@
+var e=({document_id:e,version:t,page_number:n})=>`/documents/${e}/text?version=${t}&page=${Math.ceil(n/10)}#page-${n}`;export{e as t};

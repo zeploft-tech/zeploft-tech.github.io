@@ -1,0 +1,1 @@
+import{B as e,h as t}from"./index-ZMW2-wtz.js";var n=e();function r({action:e,...r}){return n.jsx(`form`,{...r,onSubmit:n=>{n.preventDefault();let r=new URLSearchParams;for(let[e,t]of new FormData(n.currentTarget))r.set(e,String(t));t(`${e}?${r}`)}})}export{r as t};

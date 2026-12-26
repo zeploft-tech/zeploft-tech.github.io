@@ -1,0 +1,1 @@
+var e={queued:`Waiting`,running:`Working`,answered:`Done`,prepared:`Draft prepared`,no_evidence:`Nothing found`,declined:`Declined`,failed:`Failed`,cancelled:`Stopped`},t=({status:e})=>e===`queued`||e===`running`;export{t as n,e as t};

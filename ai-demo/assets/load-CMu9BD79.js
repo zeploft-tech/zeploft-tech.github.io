@@ -1,0 +1,1 @@
+import{g as e}from"./index-ZMW2-wtz.js";import{n,t}from"./api-CQ6I-hxL.js";async function r(r,i=``,a=`/documents`){/^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(r)||e();try{return await n(`${a}/${r}${i}`)}catch(n){throw n instanceof t&&n.status===404&&e(),n}}export{r as t};
