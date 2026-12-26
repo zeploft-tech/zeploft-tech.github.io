@@ -138,3 +138,7 @@ body{padding-bottom:76px}.sec{padding:60px 0}}
 .ph-pic figcaption{margin-top:12px;font-size:.88rem;color:#aab5d6;text-align:center}
 @media (max-width:960px){.ph-grid.has-pic{grid-template-columns:1fr;gap:36px}.ph-pic{max-width:560px}}
 .rcard .price,.rcard .from{flex:none}.rcard .price{font:700 2.1rem/1.1 "Space Grotesk",sans-serif;color:var(--ink,#0b1430);margin:2px 0 10px}.terms{margin-top:26px;padding-left:20px;color:var(--muted,#5b6478)}.terms li{margin:6px 0}
+/* lang switch */
+.lang{display:inline-flex;flex:none;padding:3px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);font-size:.82rem;font-weight:600;line-height:1}.lang a{display:grid;place-items:center;min-width:40px;min-height:34px;padding:0 8px;border-radius:999px;color:#c9d2ee}.lang a:hover{color:#fff}.lang a[aria-current]{background:#fff;color:#0b1430}.nav-r{display:flex;align-items:center;gap:12px;flex:none}
+@media (max-width:400px){.top .logo{font-size:1.1rem}}
+@media (min-width:821px) and (max-width:1180px){.links a{padding:8px 8px;font-size:.86rem}.links{gap:0}.nav{gap:10px}.nav-r{gap:8px}.nav .btn{padding:12px 14px;font-size:.86rem}}
