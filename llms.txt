@@ -13,6 +13,7 @@ Website starting prices: landing page from RM199, company website of up to 5 pag
 - [AI content, graphic design and video](https://zeploft.com/services/ai-content-graphic-design-video/)
 - [Data analytics and Power BI](https://zeploft.com/services/data-analytics-power-bi/)
 - [E-invoice system](https://zeploft.com/services/e-invoice-system-malaysia/): customised invoices with your branding, customer and item list, paid and due amounts
+- [Digital marketing and boosting](https://zeploft.com/services/digital-advertising-management/): Facebook, Instagram and TikTok packages. Single boost RM99 per post, monthly packages RM299, RM599 and RM999, ad budget separate
 - [All services](https://zeploft.com/services/)
 - [Demo projects](https://zeploft.com/demos/): working demos to try with sample data
 - [Zeploft AI live demo](https://zeploft.com/ai-demo/): AI document answers, agents, charts and approvals with sample data
