@@ -10,6 +10,8 @@ Website starting prices: landing page from RM199, company website of up to 5 pag
 - [E-commerce website development](https://zeploft.com/services/ecommerce-website-malaysia/): online stores from RM999 for up to 20 products
 - [AI chatbot and WhatsApp automation](https://zeploft.com/services/ai-chatbot-whatsapp-automation/)
 - [AI workflow automation](https://zeploft.com/services/ai-workflow-automation/)
+- [AI automation and workflow integration](https://zeploft.com/services/ai-automation-workflow-integration/): WhatsApp sales and booking bot, lead follow-up, invoice data entry, support bot, n8n and Make workflows
+- [LHDN e-invoicing, ERP and cloud](https://zeploft.com/services/lhdn-e-invoicing-erp-cloud-malaysia/): MyInvois integration, marketplace to accounting sync, Odoo and Zoho setup, payment flow, cloud migration
 - [AI content, graphic design and video](https://zeploft.com/services/ai-content-graphic-design-video/)
 - [Data analytics and Power BI](https://zeploft.com/services/data-analytics-power-bi/)
 - [E-invoice system](https://zeploft.com/services/e-invoice-system-malaysia/): customised invoices with your branding, customer and item list, paid and due amounts
